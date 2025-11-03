@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OTP Verification</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="otpverification.css" />
+    <link rel="stylesheet" href="pin.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="card-header">
+          <button class="back-button" id="backButton">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 19l-7-7 7-7"
+              />
+            </svg>
+          </button>
+
+          <div class="icon-circle">
+            <svg
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+              />
+            </svg>
+          </div>
+          <h1 class="title">Verify Your Email</h1>
+          <p class="subtitle">We've sent a 6-digit code to</p>
+          <p class="email" id="emailDisplay">
+            nnweremizudivinefortune@gmail.com
+          </p>
+        </div>
+
+        <div class="card-content">
+          <form id="otpForm" class="form">
+            <div class="otp-inputs">
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="0"
+                inputmode="numeric"
+              />
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="1"
+                inputmode="numeric"
+              />
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="2"
+                inputmode="numeric"
+              />
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="3"
+                inputmode="numeric"
+              />
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="4"
+                inputmode="numeric"
+              />
+              <input
+                type="text"
+                class="otp-input"
+                maxlength="1"
+                data-index="5"
+                inputmode="numeric"
+              />
+            </div>
+
+            <p class="error-message" id="otpError"></p>
+
+            <button type="submit" class="submit-button" id="submitBtn" disabled>
+              <span class="button-text">Verify</span>
+              <span class="loading-spinner" style="display: none">
+                <span class="spinner"></span>
+                Verifying...
+              </span>
+            </button>
+          </form>
+
+          <div class="resend-section">
+            <p class="resend-text">Didn't receive the code?</p>
+            <p class="timer" id="timer">Resend code in 1:00</p>
+            <button
+              type="button"
+              class="resend-button"
+              id="resendBtn"
+              style="display: none"
+            >
+              Resend OTP
+            </button>
+          </div>
+
+          <div class="demo-box">
+            <p>
+              For demo purposes, you can use <code>123456</code> as the
+              verification code, or any 6-digit number will work.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="OTPVerification.js"></script>
+  </body>
+</html>

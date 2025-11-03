@@ -1,0 +1,413 @@
+Code for Task number two
+
+HTML: <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel</title>
+    <meta
+      name="description"
+      content="Explore breathtaking destinations worldwide with WanderLux. Your trusted travel partner for unforgettable journeys."
+    />
+    
+    <link rel="stylesheet" href="air.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span class="logo-icon">✈</span>
+          <span class="logo-text">WanderLux</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="btn btn-primary btn-small">Book Now</button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-container">
+        <div class="hero-image">
+          <img
+            src="./Images/TravelAgency Image.png"
+            alt="Tropical beach destination with palm trees and crystal clear water"
+          />
+        </div>
+        <div class="hero-content">
+          <h1 class="hero-title">Discover Your Next Adventure</h1>
+          <p class="hero-subtitle">
+            Explore breathtaking destinations and create unforgettable memories
+            with our expertly curated travel experiences
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary btn-large">
+              Explore Destinations
+            </button>
+            <button class="btn btn-secondary btn-large">Plan Your Trip</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Popular Destinations</h2>
+          <p class="section-subtitle">
+            Handpicked locations that promise extraordinary experiences
+          </p>
+        </div>
+
+        <div class="destinations-grid">
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">Hot Deal</div>
+              <div class="card-image card-image-1"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Santorini, Greece</h3>
+                <span class="card-price">$1,299</span>
+              </div>
+              <p class="card-description">
+                Experience stunning sunsets, white-washed buildings, and
+                crystal-clear waters in this Mediterranean paradise.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 7 Days</span>
+                <span class="feature">✈ Direct Flight</span>
+                <span class="feature">🏨 5-Star Hotel</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">New</div>
+              <div class="card-image card-image-2"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Bali, Indonesia</h3>
+                <span class="card-price">$899</span>
+              </div>
+              <p class="card-description">
+                Immerse yourself in rich culture, pristine beaches, and lush
+                rice terraces in the Island of Gods.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 10 Days</span>
+                <span class="feature">✈ 1 Stop</span>
+                <span class="feature">🏨 Resort</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">Popular</div>
+              <div class="card-image card-image-3"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Tokyo, Japan</h3>
+                <span class="card-price">$1,599</span>
+              </div>
+              <p class="card-description">
+                Discover the perfect blend of ancient traditions and
+                cutting-edge technology in Japan's vibrant capital.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 8 Days</span>
+                <span class="feature">✈ Direct Flight</span>
+                <span class="feature">🏨 Boutique</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">Limited</div>
+              <div class="card-image card-image-4"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Paris, France</h3>
+                <span class="card-price">$1,799</span>
+              </div>
+              <p class="card-description">
+                Fall in love with the City of Light featuring iconic landmarks,
+                world-class cuisine, and timeless romance.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 6 Days</span>
+                <span class="feature">✈ Direct Flight</span>
+                <span class="feature">🏨 Luxury</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">Adventure</div>
+              <div class="card-image card-image-5"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Machu Picchu, Peru</h3>
+                <span class="card-price">$1,449</span>
+              </div>
+              <p class="card-description">
+                Trek through ancient Incan ruins and witness one of the world's
+                most spectacular archaeological wonders.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 9 Days</span>
+                <span class="feature">✈ 2 Stops</span>
+                <span class="feature">🏨 Eco-Lodge</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <div class="card-badge">Trending</div>
+              <div class="card-image card-image-6"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3 class="card-title">Dubai, UAE</h3>
+                <span class="card-price">$1,999</span>
+              </div>
+              <p class="card-description">
+                Experience luxury redefined with futuristic architecture, desert
+                safaris, and world-class shopping.
+              </p>
+              <div class="card-features">
+                <span class="feature">🌴 5 Days</span>
+                <span class="feature">✈ Direct Flight</span>
+                <span class="feature">🏨 5-Star</span>
+              </div>
+              <button class="btn btn-outline btn-full">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Why Choose WanderLux</h2>
+          <p class="section-subtitle">
+            We provide comprehensive travel solutions tailored to your dreams
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">🗺</div>
+            <h3 class="service-title">Curated Itineraries</h3>
+            <p class="service-description">
+              Expert-designed travel plans that maximize your experience while
+              fitting your schedule and budget perfectly.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">💰</div>
+            <h3 class="service-title">Best Price Guarantee</h3>
+            <p class="service-description">
+              We match and beat competitor prices to ensure you get the most
+              value for your investment in memories.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🛡</div>
+            <h3 class="service-title">Secure Booking</h3>
+            <p class="service-description">
+              Industry-leading security protocols protect your information and
+              transactions at every step.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📞</div>
+            <h3 class="service-title">24/7 Support</h3>
+            <p class="service-description">
+              Our dedicated team is always available to assist you before,
+              during, and after your journey.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What Our Travelers Say</h2>
+          <p class="section-subtitle">
+            Real stories from real adventures around the globe
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              "WanderLux transformed our honeymoon into an absolute dream. Every
+              detail was perfectly planned, from our beachfront villa to the
+              private sunset cruise. Unforgettable!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SM</div>
+              <div class="author-info">
+                <h4 class="author-name">Sarah Mitchell</h4>
+                <p class="author-location">New York, USA</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              "As a solo traveler, I was nervous about booking my first
+              international trip. The team made everything seamless and
+              connected me with amazing local guides. Can't wait for my next
+              adventure!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JC</div>
+              <div class="author-info">
+                <h4 class="author-name">James Chen</h4>
+                <p class="author-location">Singapore</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-rating">★★★★★</div>
+            <p class="testimonial-text">
+              "Our family vacation was absolutely perfect! They accommodated our
+              kids' needs while ensuring my wife and I had romantic moments too.
+              Truly a trip we'll treasure forever."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RP</div>
+              <div class="author-info">
+                <h4 class="author-name">Robert Palmer</h4>
+                <p class="author-location">London, UK</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="newsletter" id="contact">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2 class="newsletter-title">Ready to Start Your Journey?</h2>
+          <p class="newsletter-subtitle">
+            Subscribe to our newsletter for exclusive deals, travel tips, and
+            destination inspiration delivered to your inbox.
+          </p>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              class="newsletter-input"
+              placeholder="Enter your email address"
+              required
+            />
+            <button type="submit" class="btn btn-primary btn-large">
+              Get Started
+            </button>
+          </form>
+          <p class="newsletter-privacy">
+            We respect your privacy. Unsubscribe anytime.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <span class="logo-icon">✈</span>
+              <span class="logo-text">WanderLux</span>
+            </div>
+            <p class="footer-description">
+              Your trusted partner in creating extraordinary travel experiences
+              that last a lifetime.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#destinations">Destinations</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-heading">Support</h4>
+            <ul class="footer-links">
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-contact">
+              <li>📧 hello@wanderlux.com</li>
+              <li>📞 +1 (555) 123-4567</li>
+              <li>📍 New York, NY 10001</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 WanderLux. All rights reserved.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
